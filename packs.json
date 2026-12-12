@@ -1,11 +1,11 @@
 [
   {
     "language": "es",
-    "version": 1,
-    "file": "es-v1.sqlite.zlib",
-    "size": 21379883,
-    "sha256": "f9b80d2b551b2a20617cbba12a4577ba50803188746987063ffa87ed5d3637de",
-    "unpackedSize": 98017280,
+    "version": 2,
+    "file": "es-v2.sqlite.zlib",
+    "size": 21510536,
+    "sha256": "8ce1c82327c7014ada3672cfc5799b53a8523d1f75a1016893df8a78fb6d2baa",
+    "unpackedSize": 98230272,
     "entries": 118772,
     "meaningLanguages": [
       "en",
