@@ -11,5 +11,96 @@
       "en",
       "zh"
     ]
+  },
+  {
+    "language": "fr",
+    "version": 1,
+    "file": "fr-v1.sqlite.zlib",
+    "size": 10496595,
+    "sha256": "cba7f022df50b6d2014414758d9fc9beb91167494fbaec975ccf05a11acb94b5",
+    "unpackedSize": 31223808,
+    "entries": 99374,
+    "meaningLanguages": [
+      "en",
+      "zh"
+    ]
+  },
+  {
+    "language": "de",
+    "version": 1,
+    "file": "de-v1.sqlite.zlib",
+    "size": 12552228,
+    "sha256": "61a840a53e01ef75d841bf9a7c107b6752034fd7e405179a2f543f06a8f150ac",
+    "unpackedSize": 38891520,
+    "entries": 96215,
+    "meaningLanguages": [
+      "en",
+      "zh"
+    ]
+  },
+  {
+    "language": "it",
+    "version": 1,
+    "file": "it-v1.sqlite.zlib",
+    "size": 17734423,
+    "sha256": "6edc45557341ca05316aae6d97f6548032830a3e6b1ac63ecc4b3440851f6f4e",
+    "unpackedSize": 60366848,
+    "entries": 165623,
+    "meaningLanguages": [
+      "en",
+      "zh"
+    ]
+  },
+  {
+    "language": "pt",
+    "version": 1,
+    "file": "pt-v1.sqlite.zlib",
+    "size": 10773544,
+    "sha256": "2ccf18818b9ff094101053b2e77ef34290d798899f60fb28ecbfd22b5513bfc0",
+    "unpackedSize": 34426880,
+    "entries": 84059,
+    "meaningLanguages": [
+      "en",
+      "zh"
+    ]
+  },
+  {
+    "language": "ru",
+    "version": 1,
+    "file": "ru-v1.sqlite.zlib",
+    "size": 14695448,
+    "sha256": "a7b679efbeae08456d75b29902ba705175c9419e693eb515fea5f15a108f0305",
+    "unpackedSize": 54841344,
+    "entries": 60165,
+    "meaningLanguages": [
+      "en",
+      "zh"
+    ]
+  },
+  {
+    "language": "ja",
+    "version": 1,
+    "file": "ja-v1.sqlite.zlib",
+    "size": 13113166,
+    "sha256": "e815e71a0962e53b4d87d01c57c5da9144936295830d7c34eeba3caba4ad28af",
+    "unpackedSize": 40321024,
+    "entries": 110876,
+    "meaningLanguages": [
+      "en",
+      "zh"
+    ]
+  },
+  {
+    "language": "ko",
+    "version": 1,
+    "file": "ko-v1.sqlite.zlib",
+    "size": 6801311,
+    "sha256": "80403926d919df731d0b651338bef9fb2b9c0a7d93a3842435a2e42bf5f9e84f",
+    "unpackedSize": 20963328,
+    "entries": 63491,
+    "meaningLanguages": [
+      "en",
+      "zh"
+    ]
   }
 ]
